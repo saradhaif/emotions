@@ -123,8 +123,3 @@ Model performance is evaluated using:
 ## Author
 
 **Sara Dhaif**
-
-Data Science and Business Analytics Graduate
-
-- [GitHub](https://github.com/saradhaif)
-- [Portfolio](https://saradhaif.github.io/)
